@@ -1,0 +1,118 @@
+/* Seminar-Laboratori 1 - Dizajni fillestar */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f6fb;
+    color: #142b50;
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 30px;
+    }
+    h1 {
+    color: #142b50;
+    border-bottom: 2px solid #24558a;
+    padding-bottom: 15px;
+    }
+    h2 {
+    margin-top: 35px;
+    }
+    input {
+        padding: 12px;
+        border: 1px solid #cbd5e1;
+        border-radius: 6px;
+        }
+        button {
+        padding: 12px 18px;
+        background: #142b50;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        }
+        button:hover {
+        background: #24558a;
+        }
+        /* Lista e studentëve */
+#lista {
+    list-style: none;
+    padding: 0;
+    }
+    #lista li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 12px 16px;
+    margin-bottom: 10px;
+    background: #ffffff;
+    border: 1px solid #dce4ef;
+    border-radius: 8px;
+}
+#lista li span {
+font-weight: 500;
+}
+/* Butoni Fshi */
+.btn-fshi {
+background: #fee2e2;
+color: #b91c1c;
+padding: 8px 14px;
+border-radius: 6px;
+}
+.btn-fshi:hover {
+background: #fecaca;}
+/* Grupi i butonave */
+.veprimet {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    }
+    /* Butoni Modifiko */
+    .btn-modifiko {
+    background: #e7efff;
+    color: #174a8b;
+    padding: 8px 14px;
+    border-radius: 6px;
+    }
+    .btn-modifiko:hover {
+    background: #d4e4ff;
+    }
+    /* Numërimi i studentëve */
+.statistika {
+    margin-top: 25px;
+    font-weight: 600;
+}
+#numriStudenteve {
+color: #174a8b;
+font-size: 20px;
+}
+/* Kërkimi */
+label[for="kerko"] {
+display: block;
+margin-bottom: 8px;
+font-weight: 600;
+}
+#kerko {
+display: block;
+width: 100%;
+box-sizing: border-box;
+padding: 12px;
+margin-bottom: 20px;
+border: 1px solid #cbd5e1;
+border-radius: 8px;
+background: white;
+}
+/* Mesazhet informuese */
+#mesazhi {
+color: #64748b;
+font-style: italic;
+margin-top: 12px;
+}
+/* Commit 09 - Mesazhet e validimit */
+#gabimi {
+    color: #b91c1c;
+    font-size: 13px;
+    font-weight: 500;
+    margin-top: 10px;
+    }
+    #gabimi:empty {
+    display: none;
+    }
