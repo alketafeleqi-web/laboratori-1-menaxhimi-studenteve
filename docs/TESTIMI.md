@@ -14,7 +14,7 @@ për menaxhimin e studentëve.
 ## 3. Rastet e testimit
 ### TC-01 – Regjistrimi i studentit
 Veprimi:
-Regjistro "Arlind Alla".
+Regjistro "Alketa Feleqi".
 Rezultati i pritshëm:
 Studenti shfaqet në listë.
 Rezultati aktual:
@@ -22,7 +22,7 @@ Studenti u regjistrua me sukses dhe u shfaq në listë.
 Statusi: [PASS]
 ### TC-02 – Regjistrimi i dyfishtë
 Veprimi:
-Regjistro sërish "Arlind Alla".
+Regjistro sërish "Alketa Feleqi".
 Rezultati i pritshëm:
 Shfaqet mesazh gabimi dhe studenti
 nuk regjistrohet dy herë.
@@ -32,7 +32,7 @@ nuk u regjistrua dy herë.
 Statusi: [PASS]
 ### TC-03 – Validimi i karaktereve
 Veprimi:
-Regjistro "Arlind123".
+Regjistro "Alketa123".
 Rezultati i pritshëm:
 Aplikacioni refuzon emrin.
 Rezultati aktual:
@@ -40,7 +40,7 @@ Aplikacioni refuzoi emrin që përmbante numra.
 Statusi: [PASS]
 ### TC-04 – Modifikimi i studentit
 Veprimi:
-Ndrysho "Arlind Alla" në "Arlind Hoxha".
+Ndrysho "Alketa Feleqi" në "Arlind Hoxha".
 Rezultati i pritshëm:
 Lista përditësohet me emrin e ri.
 Rezultati aktual:
