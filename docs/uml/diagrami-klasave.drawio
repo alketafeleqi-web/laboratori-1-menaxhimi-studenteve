@@ -1,0 +1,66 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="F80XAu2L5YlG85NxrmBD">
+    <mxGraphModel dx="1676" dy="1350" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="VOjkDF99nARk43il2dVI-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
+          <mxGeometry height="667" width="779" x="-141" y="-89" as="geometry" />
+        </mxCell>
+        <mxCell id="VOjkDF99nARk43il2dVI-5" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=29;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;strokeColor=#D5DAE1;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F7F8FA;" value="Studenti" vertex="1">
+          <mxGeometry height="126" width="266" x="300" y="393" as="geometry" />
+        </mxCell>
+        <mxCell id="VOjkDF99nARk43il2dVI-6" parent="VOjkDF99nARk43il2dVI-5" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;fontSize=13;fontColor=#1B1F24;" value="-emri: String" vertex="1">
+          <mxGeometry height="25" width="266" y="29" as="geometry" />
+        </mxCell>
+        <mxCell id="VOjkDF99nARk43il2dVI-7" parent="VOjkDF99nARk43il2dVI-5" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;fontSize=13;fontColor=#1B1F24;" value="&lt;div&gt;+ merrEmrin(): String&lt;/div&gt;&lt;div&gt;+ ndryshoEmrin(emriIRi: String): void&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72" width="266" y="54" as="geometry" />
+        </mxCell>
+        <mxCell id="VOjkDF99nARk43il2dVI-8" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=29;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;strokeColor=#D5DAE1;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F7F8FA;" value="MenaxhuesiStudenteve" vertex="1">
+          <mxGeometry height="271" width="327" x="-39" y="-65" as="geometry" />
+        </mxCell>
+        <mxCell id="VOjkDF99nARk43il2dVI-9" parent="VOjkDF99nARk43il2dVI-8" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;fontSize=13;fontColor=#1B1F24;" value="- studentet: Studenti[]" vertex="1">
+          <mxGeometry height="25" width="327" y="29" as="geometry" />
+        </mxCell>
+        <mxCell id="VOjkDF99nARk43il2dVI-10" parent="VOjkDF99nARk43il2dVI-8" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;fontSize=13;fontColor=#1B1F24;" value="&lt;div&gt;+ regjistroStudentin(emri: String): void&lt;/div&gt;&lt;div&gt;+ modifikoStudentin(index: Number, emri: String): void&lt;/div&gt;&lt;div&gt;+ fshiStudentin(index: Number): void&lt;/div&gt;&lt;div&gt;+ kerkoStudentet(tekst: String): Studenti[]&lt;/div&gt;&lt;div&gt;+ numeroStudentet(): Number&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ validoEmrin(emri: String): String&lt;/div&gt;" vertex="1">
+          <mxGeometry height="217" width="327" y="54" as="geometry" />
+        </mxCell>
+        <mxCell id="VOjkDF99nARk43il2dVI-11" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=middle;childLayout=stackLayout;horizontal=1;startSize=29;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;whiteSpace=wrap;strokeColor=#D5DAE1;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F7F8FA;" value="RuajtjaLokale" vertex="1">
+          <mxGeometry height="149" width="220" x="-68" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="VOjkDF99nARk43il2dVI-12" parent="VOjkDF99nARk43il2dVI-11" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;fontSize=13;fontColor=#1B1F24;" value="- celesi: String" vertex="1">
+          <mxGeometry height="25" width="220" y="29" as="geometry" />
+        </mxCell>
+        <mxCell id="VOjkDF99nARk43il2dVI-13" parent="VOjkDF99nARk43il2dVI-11" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;fontSize=13;fontColor=#1B1F24;" value="&lt;div&gt;+ lexoStudentet(): Studenti[]&lt;/div&gt;&lt;div&gt;+ ruajStudentet(studentet: Studenti[]): void&lt;/div&gt;" vertex="1">
+          <mxGeometry height="95" width="220" y="54" as="geometry" />
+        </mxCell>
+        <mxCell id="VOjkDF99nARk43il2dVI-18" edge="1" parent="1" source="VOjkDF99nARk43il2dVI-10" style="endArrow=open;html=1;rounded=0;align=center;verticalAlign=bottom;dashed=1;endFill=0;labelBackgroundColor=none;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=7;libavoidEdgeSpacing=14;exitX=0.291;exitY=1.005;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="VOjkDF99nARk43il2dVI-11" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="168" y="272" as="sourcePoint" />
+            <mxPoint x="328" y="272" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VOjkDF99nARk43il2dVI-19" connectable="0" parent="VOjkDF99nARk43il2dVI-18" style="resizable=0;html=1;align=center;verticalAlign=top;labelBackgroundColor=none;" value="&lt;span style=&quot;background-color: rgb(126, 166, 224);&quot;&gt;perdor&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VOjkDF99nARk43il2dVI-20" edge="1" parent="1" source="VOjkDF99nARk43il2dVI-10" style="endArrow=open;startArrow=none;endFill=0;startFill=0;endSize=8;html=1;verticalAlign=bottom;labelBackgroundColor=none;strokeWidth=1;rounded=1;strokeColor=#8A94A6;fontSize=11;fontColor=#000000;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;libavoidRouting=1;libavoidEdgeSpacing=14;exitX=0.667;exitY=1.005;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="VOjkDF99nARk43il2dVI-5" value="&lt;span style=&quot;background-color: rgb(126, 166, 224);&quot;&gt;menaxhon&lt;/span&gt;">
+          <mxGeometry relative="1" width="160" x="0.7634" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="179" y="290" />
+              <mxPoint x="433" y="290" />
+            </Array>
+            <mxPoint x="169" y="272" as="sourcePoint" />
+            <mxPoint x="394.75" y="264.92" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VOjkDF99nARk43il2dVI-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;fontColor=#1B1F24;" value="1" vertex="1">
+          <mxGeometry height="12" width="30" x="145" y="212" as="geometry" />
+        </mxCell>
+        <mxCell id="VOjkDF99nARk43il2dVI-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="0..*" vertex="1">
+          <mxGeometry height="26" width="23" x="433" y="356" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
