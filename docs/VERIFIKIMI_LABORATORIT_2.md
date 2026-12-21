@@ -183,7 +183,7 @@ Rezultati i pritshëm:
 Numri total ndryshon nga 1
 në 2 dhe pastaj në 1.
 
-Statusi: Për t'u testuar.
+Statusi: Numri ndryshon.
 
 ## TC-10 – Kërkimi pa rezultate
 
@@ -195,7 +195,7 @@ Rezultati i pritshëm:
 Shfaqet mesazhi se nuk u gjet
 asnjë student.
 
-Statusi: Për t'u testuar.
+Statusi: Nuk u gjet asnjë student.
 
 ---
 
@@ -208,7 +208,7 @@ Kontrollo që:
 - Formulari është i qartë.
 - Mesazhet janë të lexueshme.
 
-Statusi: Për t'u verifikuar.
+Statusi: perdorshmeria eshte ok.
 
 ## RNF-02 – Përshtatshmëria
 
@@ -217,14 +217,14 @@ Kontrollo aplikacionin në:
 - Tablet
 - Telefon
 
-Statusi: Për t'u verifikuar.
+Statusi: Eshte i pershtatshem per cdo pajisje.
 
 ## RNF-03 – Performanca
 
 Regjistro disa dhjetëra studentë
 dhe kontrollo reagimin e aplikacionit.
 
-Statusi: Për t'u verifikuar.
+Statusi: u kontrrollua.
 
 ## RNF-04 – Mirëmbajtja
 
@@ -234,7 +234,7 @@ Kontrollo organizimin e kodit:
 - css/styles.css
 - js/script.js
 
-Statusi: Për t'u verifikuar.
+Statusi: u kontrrolluan.
 
 ## RNF-05 – Privatësia
 
@@ -244,7 +244,7 @@ lokalisht në shfletues.
 Aplikacioni nuk duhet përdorur
 për ruajtjen e të dhënave sensitive.
 
-Statusi: Për t'u verifikuar.
+Statusi: te dhenat ruhen ne shfletues.
 
 ---
 
